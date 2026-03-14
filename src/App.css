@@ -1,38 +1,84 @@
-.App {
-  text-align: center;
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f4f4f4;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.dashboard-container {
+  padding: 20px;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.upload-container {
+  margin-bottom: 20px;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+.file-name {
+  margin-top: 8px;
+  font-size: 14px;
+}
+
+.dashboard-layout {
   display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+  gap: 20px;
+}
+
+.diagram-section {
+  flex: 3;
+}
+
+.components-section {
+  flex: 1;
+}
+
+.diagram-viewer {
+  background: white;
+  padding: 15px;
+  border: 1px solid #ddd;
+}
+
+.diagram-image {
+  max-width: 100%;
+}
+
+.zoom-controls {
+  margin-bottom: 10px;
+}
+
+.zoom-controls button {
+  margin-right: 10px;
+  padding: 6px 10px;
+}
+
+.component-panel {
+  background: white;
+  border: 1px solid #ddd;
+  padding: 10px;
+}
+
+.component-item {
+  padding: 10px;
+  border-bottom: 1px solid #eee;
+  cursor: pointer;
+}
+
+.component-item:hover {
+  background: #f0f0f0;
+}
+
+.component-item.active {
+  background: #2c7be5;
   color: white;
 }
 
-.App-link {
-  color: #61dafb;
+.viewer-placeholder {
+  background: white;
+  border: 1px dashed #ccc;
+  padding: 40px;
+  text-align: center;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
+@media (max-width: 768px) {
+  .dashboard-layout {
+    flex-direction: column;
   }
 }
